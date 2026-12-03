@@ -1,6 +1,6 @@
 {
   "success": 1,
-  "server_time": 1796188195,
+  "server_time": 1796277083,
   "response": {
     "asset": {
       "patch": [
@@ -3579,7 +3579,7 @@
       ],
       "content": "必需更新版本才能使用",
       "is_need_update": true,
-      "latest_version": "4.01",
+      "latest_version": "4.17",
       "title": "新版本通知",
       "url": "https://itunes.apple.com/hk/app/lihkg-tao-lun-qu/id1178373396?ls=1&mt=8"
     }
