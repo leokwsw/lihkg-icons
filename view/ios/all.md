@@ -63,9 +63,9 @@ Keywords : rip, 悼念, 哀悼, r.i.p
 ## xm [聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -129,48 +129,53 @@ To 2025-12-31T23:59:59+08:00
 | clown_combo | `#adore#xm #:o)_2#xm` | ![clown_combo](../../assets/ios/faces/xm/clown_combo.gif) | ![clown_combo](../../assets/ios/faces_png/xm/clown_combo.png) |
 | angry_combo | `#:-[#xm #?_?#xm` | ![angry_combo](../../assets/ios/faces/xm/angry_combo.gif) | ![angry_combo](../../assets/ios/faces_png/xm/angry_combo.png) |
 
-## snakexm [snakexm]
+## horsexm [horsexm]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
-| smile | `#:)#snakexm` | ![smile](../../assets/ios/faces/snakexm/smile.gif) | ![smile](../../assets/ios/faces_png/snakexm/smile.png) |
-| laugh | `#:D#snakexm` | ![laugh](../../assets/ios/faces/snakexm/laugh.gif) | ![laugh](../../assets/ios/faces_png/snakexm/laugh.png) |
-| nose | `#nose#snakexm` | ![nose](../../assets/ios/faces/snakexm/nose.gif) | ![nose](../../assets/ios/faces_png/snakexm/nose.png) |
-| want | `#want#snakexm` | ![want](../../assets/ios/faces/snakexm/want.gif) | ![want](../../assets/ios/faces_png/snakexm/want.png) |
-| knife | `#knife#snakexm` | ![knife](../../assets/ios/faces/snakexm/knife.gif) | ![knife](../../assets/ios/faces_png/snakexm/knife.png) |
-| shotgun | `#shotgun#snakexm` | ![shotgun](../../assets/ios/faces/snakexm/shotgun.gif) | ![shotgun](../../assets/ios/faces_png/snakexm/shotgun.png) |
-| explosion | `#explosion#snakexm` | ![explosion](../../assets/ios/faces/snakexm/explosion.gif) | ![explosion](../../assets/ios/faces_png/snakexm/explosion.png) |
-| sweat | `#sweat#snakexm` | ![sweat](../../assets/ios/faces/snakexm/sweat.gif) | ![sweat](../../assets/ios/faces_png/snakexm/sweat.png) |
-| write | `#write#snakexm` | ![write](../../assets/ios/faces/snakexm/write.gif) | ![write](../../assets/ios/faces_png/snakexm/write.png) |
-| confuse | `#confuse#snakexm` | ![confuse](../../assets/ios/faces/snakexm/confuse.gif) | ![confuse](../../assets/ios/faces_png/snakexm/confuse.png) |
-| wtf | `#wtf#snakexm` | ![wtf](../../assets/ios/faces/snakexm/wtf.gif) | ![wtf](../../assets/ios/faces_png/snakexm/wtf.png) |
-| scream | `#scream#snakexm` | ![scream](../../assets/ios/faces/snakexm/scream.gif) | ![scream](../../assets/ios/faces_png/snakexm/scream.png) |
-| shock | `#shock#snakexm` | ![shock](../../assets/ios/faces/snakexm/shock.gif) | ![shock](../../assets/ios/faces_png/snakexm/shock.png) |
-| wow | `#wow#snakexm` | ![wow](../../assets/ios/faces/snakexm/wow.gif) | ![wow](../../assets/ios/faces_png/snakexm/wow.png) |
-| boring | `#boring#snakexm` | ![boring](../../assets/ios/faces/snakexm/boring.gif) | ![boring](../../assets/ios/faces_png/snakexm/boring.png) |
-| sad | `#sad#snakexm` | ![sad](../../assets/ios/faces/snakexm/sad.gif) | ![sad](../../assets/ios/faces_png/snakexm/sad.png) |
-| sad2 | `#sad2#snakexm` | ![sad2](../../assets/ios/faces/snakexm/sad2.gif) | ![sad2](../../assets/ios/faces_png/snakexm/sad2.png) |
-| bye | `#bye#snakexm` | ![bye](../../assets/ios/faces/snakexm/bye.gif) | ![bye](../../assets/ios/faces_png/snakexm/bye.png) |
-| eat | `#eat#snakexm` | ![eat](../../assets/ios/faces/snakexm/eat.gif) | ![eat](../../assets/ios/faces_png/snakexm/eat.png) |
-| drink | `#drink#snakexm` | ![drink](../../assets/ios/faces/snakexm/drink.gif) | ![drink](../../assets/ios/faces_png/snakexm/drink.png) |
-| think | `#think#snakexm` | ![think](../../assets/ios/faces/snakexm/think.gif) | ![think](../../assets/ios/faces_png/snakexm/think.png) |
-| hypnosis | `#hypnosis#snakexm` | ![hypnosis](../../assets/ios/faces/snakexm/hypnosis.gif) | ![hypnosis](../../assets/ios/faces_png/snakexm/hypnosis.png) |
-| arcade | `#arcade#snakexm` | ![arcade](../../assets/ios/faces/snakexm/arcade.gif) | ![arcade](../../assets/ios/faces_png/snakexm/arcade.png) |
-| sign | `#sign#snakexm` | ![sign](../../assets/ios/faces/snakexm/sign.gif) | ![sign](../../assets/ios/faces_png/snakexm/sign.png) |
-| zzz | `#zzz#snakexm` | ![zzz](../../assets/ios/faces/snakexm/zzz.gif) | ![zzz](../../assets/ios/faces_png/snakexm/zzz.png) |
-| lihkg | `#lihkg#snakexm` | ![lihkg](../../assets/ios/faces/snakexm/lihkg.gif) | ![lihkg](../../assets/ios/faces_png/snakexm/lihkg.png) |
+| smile | `#smile#horsexm` | ![smile](../../assets/ios/faces/horsexm/smile.gif) | ![smile](../../assets/ios/faces_png/horsexm/smile.png) |
+| smile2 | `#smile2#horsexm` | ![smile2](../../assets/ios/faces/horsexm/smile2.gif) | ![smile2](../../assets/ios/faces_png/horsexm/smile2.png) |
+| smile3 | `#smile3#horsexm` | ![smile3](../../assets/ios/faces/horsexm/smile3.gif) | ![smile3](../../assets/ios/faces_png/horsexm/smile3.png) |
+| laugh | `#laugh#horsexm` | ![laugh](../../assets/ios/faces/horsexm/laugh.gif) | ![laugh](../../assets/ios/faces_png/horsexm/laugh.png) |
+| haha | `#haha#horsexm` | ![haha](../../assets/ios/faces/horsexm/haha.gif) | ![haha](../../assets/ios/faces_png/horsexm/haha.png) |
+| sosad | `#sosad#horsexm` | ![sosad](../../assets/ios/faces/horsexm/sosad.gif) | ![sosad](../../assets/ios/faces_png/horsexm/sosad.png) |
+| rose | `#rose#horsexm` | ![rose](../../assets/ios/faces/horsexm/rose.gif) | ![rose](../../assets/ios/faces_png/horsexm/rose.png) |
+| selfie | `#selfie#horsexm` | ![selfie](../../assets/ios/faces/horsexm/selfie.gif) | ![selfie](../../assets/ios/faces_png/horsexm/selfie.png) |
+| glasses | `#glasses#horsexm` | ![glasses](../../assets/ios/faces/horsexm/glasses.gif) | ![glasses](../../assets/ios/faces_png/horsexm/glasses.png) |
+| muscle | `#muscle#horsexm` | ![muscle](../../assets/ios/faces/horsexm/muscle.gif) | ![muscle](../../assets/ios/faces_png/horsexm/muscle.png) |
+| dance | `#dance#horsexm` | ![dance](../../assets/ios/faces/horsexm/dance.gif) | ![dance](../../assets/ios/faces_png/horsexm/dance.png) |
+| bye | `#bye#horsexm` | ![bye](../../assets/ios/faces/horsexm/bye.gif) | ![bye](../../assets/ios/faces_png/horsexm/bye.png) |
+| rope | `#rope#horsexm` | ![rope](../../assets/ios/faces/horsexm/rope.gif) | ![rope](../../assets/ios/faces_png/horsexm/rope.png) |
+| drink | `#drink#horsexm` | ![drink](../../assets/ios/faces/horsexm/drink.gif) | ![drink](../../assets/ios/faces_png/horsexm/drink.png) |
+| gone | `#gone#horsexm` | ![gone](../../assets/ios/faces/horsexm/gone.gif) | ![gone](../../assets/ios/faces_png/horsexm/gone.png) |
+| betting | `#betting#horsexm` | ![betting](../../assets/ios/faces/horsexm/betting.gif) | ![betting](../../assets/ios/faces_png/horsexm/betting.png) |
+| unicorn | `#unicorn#horsexm` | ![unicorn](../../assets/ios/faces/horsexm/unicorn.gif) | ![unicorn](../../assets/ios/faces_png/horsexm/unicorn.png) |
+| angry | `#angry#horsexm` | ![angry](../../assets/ios/faces/horsexm/angry.gif) | ![angry](../../assets/ios/faces_png/horsexm/angry.png) |
+| cry | `#cry#horsexm` | ![cry](../../assets/ios/faces/horsexm/cry.gif) | ![cry](../../assets/ios/faces_png/horsexm/cry.png) |
+| jeng | `#jeng#horsexm` | ![jeng](../../assets/ios/faces/horsexm/jeng.gif) | ![jeng](../../assets/ios/faces_png/horsexm/jeng.png) |
+| good | `#good#horsexm` | ![good](../../assets/ios/faces/horsexm/good.gif) | ![good](../../assets/ios/faces_png/horsexm/good.png) |
+| zero | `#zero#horsexm` | ![zero](../../assets/ios/faces/horsexm/zero.gif) | ![zero](../../assets/ios/faces_png/horsexm/zero.png) |
+| look | `#look#horsexm` | ![look](../../assets/ios/faces/horsexm/look.gif) | ![look](../../assets/ios/faces_png/horsexm/look.png) |
+| huh | `#huh#horsexm` | ![huh](../../assets/ios/faces/horsexm/huh.gif) | ![huh](../../assets/ios/faces_png/horsexm/huh.png) |
+| nah | `#nah#horsexm` | ![nah](../../assets/ios/faces/horsexm/nah.gif) | ![nah](../../assets/ios/faces_png/horsexm/nah.png) |
+| sad | `#sad#horsexm` | ![sad](../../assets/ios/faces/horsexm/sad.gif) | ![sad](../../assets/ios/faces_png/horsexm/sad.png) |
+| shock | `#shock#horsexm` | ![shock](../../assets/ios/faces/horsexm/shock.gif) | ![shock](../../assets/ios/faces_png/horsexm/shock.png) |
+| what | `#what#horsexm` | ![what](../../assets/ios/faces/horsexm/what.gif) | ![what](../../assets/ios/faces_png/horsexm/what.png) |
+| wtf | `#wtf#horsexm` | ![wtf](../../assets/ios/faces/horsexm/wtf.gif) | ![wtf](../../assets/ios/faces_png/horsexm/wtf.png) |
+| zzz | `#zzz#horsexm` | ![zzz](../../assets/ios/faces/horsexm/zzz.gif) | ![zzz](../../assets/ios/faces_png/horsexm/zzz.png) |
+| lihkg | `#lihkg#horsexm` | ![lihkg](../../assets/ios/faces/horsexm/lihkg.gif) | ![lihkg](../../assets/ios/faces_png/horsexm/lihkg.png) |
 
 ## dogxm [連狗聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -229,9 +234,9 @@ To 2025-12-31T23:59:59+08:00
 ## pigxm [連豬聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -292,9 +297,9 @@ To 2025-12-31T23:59:59+08:00
 ## mousexm [連鼠聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -343,9 +348,9 @@ To 2025-12-31T23:59:59+08:00
 ## catxm [連貓聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -380,9 +385,9 @@ To 2025-12-31T23:59:59+08:00
 ## cowxm [連牛聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -425,9 +430,9 @@ To 2025-12-31T23:59:59+08:00
 ## tigerxm [連虎聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -468,9 +473,9 @@ To 2025-12-31T23:59:59+08:00
 ## rabbitxm [連兔聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -518,9 +523,9 @@ To 2025-12-31T23:59:59+08:00
 ## dragonxm [dragonxm]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
@@ -564,12 +569,48 @@ To 2025-12-31T23:59:59+08:00
 | backpain_connect | `#throw#catxm #backpain#dragonxm` | ![backpain_connect](../../assets/ios/faces/dragonxm/backpain_connect.gif) | ![backpain_connect](../../assets/ios/faces_png/dragonxm/backpain_connect.png) |
 | wheelchair_connect | `#car#cowxm #wheelchair#dragonxm` | ![wheelchair_connect](../../assets/ios/faces/dragonxm/wheelchair_connect.gif) | ![wheelchair_connect](../../assets/ios/faces_png/dragonxm/wheelchair_connect.png) |
 
+## snakexm [snakexm]
+
+### Show On
+From 2026-12-15T00:00:00+08:00
+
+To 2026-12-31T23:59:59+08:00
+
+| Filename | Emoji | GIF | PNG |
+| --- | --- | --- | --- |
+| smile | `#:)#snakexm` | ![smile](../../assets/ios/faces/snakexm/smile.gif) | ![smile](../../assets/ios/faces_png/snakexm/smile.png) |
+| laugh | `#:D#snakexm` | ![laugh](../../assets/ios/faces/snakexm/laugh.gif) | ![laugh](../../assets/ios/faces_png/snakexm/laugh.png) |
+| nose | `#nose#snakexm` | ![nose](../../assets/ios/faces/snakexm/nose.gif) | ![nose](../../assets/ios/faces_png/snakexm/nose.png) |
+| want | `#want#snakexm` | ![want](../../assets/ios/faces/snakexm/want.gif) | ![want](../../assets/ios/faces_png/snakexm/want.png) |
+| knife | `#knife#snakexm` | ![knife](../../assets/ios/faces/snakexm/knife.gif) | ![knife](../../assets/ios/faces_png/snakexm/knife.png) |
+| shotgun | `#shotgun#snakexm` | ![shotgun](../../assets/ios/faces/snakexm/shotgun.gif) | ![shotgun](../../assets/ios/faces_png/snakexm/shotgun.png) |
+| explosion | `#explosion#snakexm` | ![explosion](../../assets/ios/faces/snakexm/explosion.gif) | ![explosion](../../assets/ios/faces_png/snakexm/explosion.png) |
+| sweat | `#sweat#snakexm` | ![sweat](../../assets/ios/faces/snakexm/sweat.gif) | ![sweat](../../assets/ios/faces_png/snakexm/sweat.png) |
+| write | `#write#snakexm` | ![write](../../assets/ios/faces/snakexm/write.gif) | ![write](../../assets/ios/faces_png/snakexm/write.png) |
+| confuse | `#confuse#snakexm` | ![confuse](../../assets/ios/faces/snakexm/confuse.gif) | ![confuse](../../assets/ios/faces_png/snakexm/confuse.png) |
+| wtf | `#wtf#snakexm` | ![wtf](../../assets/ios/faces/snakexm/wtf.gif) | ![wtf](../../assets/ios/faces_png/snakexm/wtf.png) |
+| scream | `#scream#snakexm` | ![scream](../../assets/ios/faces/snakexm/scream.gif) | ![scream](../../assets/ios/faces_png/snakexm/scream.png) |
+| shock | `#shock#snakexm` | ![shock](../../assets/ios/faces/snakexm/shock.gif) | ![shock](../../assets/ios/faces_png/snakexm/shock.png) |
+| wow | `#wow#snakexm` | ![wow](../../assets/ios/faces/snakexm/wow.gif) | ![wow](../../assets/ios/faces_png/snakexm/wow.png) |
+| boring | `#boring#snakexm` | ![boring](../../assets/ios/faces/snakexm/boring.gif) | ![boring](../../assets/ios/faces_png/snakexm/boring.png) |
+| sad | `#sad#snakexm` | ![sad](../../assets/ios/faces/snakexm/sad.gif) | ![sad](../../assets/ios/faces_png/snakexm/sad.png) |
+| sad2 | `#sad2#snakexm` | ![sad2](../../assets/ios/faces/snakexm/sad2.gif) | ![sad2](../../assets/ios/faces_png/snakexm/sad2.png) |
+| bye | `#bye#snakexm` | ![bye](../../assets/ios/faces/snakexm/bye.gif) | ![bye](../../assets/ios/faces_png/snakexm/bye.png) |
+| eat | `#eat#snakexm` | ![eat](../../assets/ios/faces/snakexm/eat.gif) | ![eat](../../assets/ios/faces_png/snakexm/eat.png) |
+| drink | `#drink#snakexm` | ![drink](../../assets/ios/faces/snakexm/drink.gif) | ![drink](../../assets/ios/faces_png/snakexm/drink.png) |
+| think | `#think#snakexm` | ![think](../../assets/ios/faces/snakexm/think.gif) | ![think](../../assets/ios/faces_png/snakexm/think.png) |
+| hypnosis | `#hypnosis#snakexm` | ![hypnosis](../../assets/ios/faces/snakexm/hypnosis.gif) | ![hypnosis](../../assets/ios/faces_png/snakexm/hypnosis.png) |
+| arcade | `#arcade#snakexm` | ![arcade](../../assets/ios/faces/snakexm/arcade.gif) | ![arcade](../../assets/ios/faces_png/snakexm/arcade.png) |
+| sign | `#sign#snakexm` | ![sign](../../assets/ios/faces/snakexm/sign.gif) | ![sign](../../assets/ios/faces_png/snakexm/sign.png) |
+| zzz | `#zzz#snakexm` | ![zzz](../../assets/ios/faces/snakexm/zzz.gif) | ![zzz](../../assets/ios/faces_png/snakexm/zzz.png) |
+| lihkg | `#lihkg#snakexm` | ![lihkg](../../assets/ios/faces/snakexm/lihkg.gif) | ![lihkg](../../assets/ios/faces_png/snakexm/lihkg.png) |
+
 ## lm2xm [腦魔2聖誕版]
 
 ### Show On
-From 2025-12-15T00:00:00+08:00
+From 2026-12-15T00:00:00+08:00
 
-To 2025-12-31T23:59:59+08:00
+To 2026-12-31T23:59:59+08:00
 
 | Filename | Emoji | GIF | PNG |
 | --- | --- | --- | --- |
